@@ -1,0 +1,246 @@
+:root {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --accent: #4f46e5;
+  --text: #1e293b;
+  --border: #e2e8f0;
+}
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* STATS */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.card p {
+  margin: 0;
+  opacity: .6;
+}
+
+.card h2 {
+  margin: 5px 0 0;
+  color: var(--accent);
+}
+
+/* ADD TASK */
+.add-task {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 30px;
+  border: 1px solid var(--border);
+}
+
+#addBtn {
+  width: 55px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.controls input,
+select {
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
+.bulk-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+/* TABLE */
+.table {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 10px;
+}
+
+.table-header,
+.task-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 10px;
+  align-items: center;
+}
+
+.table-header {
+  font-weight: bold;
+  opacity: .6;
+}
+
+.task-row {
+  margin-top: 8px;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.task-row button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.complete {
+  background: #22c55e;
+  color: white;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}
+
+/* DARK MODE */
+body.dark {
+  --bg: #111827;
+  --card: #1f2937;
+  --text: #f3f4f6;
+  --border: #374151;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#darkToggle {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+}
+
+.delete-selected {
+  margin: 10px 0;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+}
+
+
+/* Table Grid Fix */
+.table-header,
+.task-row {
+  display: grid;
+  grid-template-columns: 80px 2fr 1fr 1fr 80px;
+  align-items: center;
+}
+
+/* Left Side Actions */
+.left-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Delete Icon */
+.delete-icon {
+  background: linear-gradient(135deg, #ff4d4d, #b91c1c);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(255, 0, 0, 0.3);
+}
+
+/* Save Button */
+.save-btn {
+  background: linear-gradient(135deg, #22c55e, #15803d);
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 255, 100, 0.3);
+  cursor: pointer;
+}
+
+/* Task Card Look */
+.task-row {
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.04);
+  transition: 0.2s;
+}
+
+.task-row:hover {
+  transform: translateY(-2px);
+}
+
+/* Status Select */
+.status-select {
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+/* DARK MODE DRAMATIC */
+body.dark .task-row {
+  background: linear-gradient(145deg, #1f2937, #111827);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+body.dark .delete-icon {
+  box-shadow: 0 0 12px #ff4d4d;
+}
+
+body.dark .save-btn {
+  box-shadow: 0 0 12px #22c55e;
+}
+
+#searchBtn {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  cursor: pointer;
+}

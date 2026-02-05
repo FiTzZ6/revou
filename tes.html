@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Todo Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <div class="app">
+      <div class="topbar">
+        <h1>Task Dashboard</h1>
+        <button id="darkToggle">🌙</button>
+      </div>
+
+      <!-- TOP STATS -->
+      <div class="stats">
+        <div class="card">
+          <p>Total Tasks</p>
+          <h2 id="totalTasks">0</h2>
+        </div>
+        <div class="card">
+          <p>Completed</p>
+          <h2 id="completedTasks">0</h2>
+        </div>
+        <div class="card">
+          <p>Pending</p>
+          <h2 id="pendingTasks">0</h2>
+        </div>
+        <div class="card">
+          <p>Progress</p>
+          <h2 id="progress">0%</h2>
+        </div>
+      </div>
+
+      <!-- ADD TASK -->
+      <div class="add-task">
+        <input type="text" id="taskInput" placeholder="Add a todo..." />
+        <input type="date" id="dateInput" />
+        <button id="addBtn">+</button>
+      </div>
+
+      <!-- SEARCH + FILTER -->
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search tasks..." />
+
+        <select id="filterStatus">
+          <option value="all">All Tasks</option>
+          <option value="Pending">Pending</option>
+          <option value="Completed">Completed</option>
+          <option value="dateRange">Date Range</option>
+        </select>
+
+        <input type="date" id="fromDate" style="display:none;">
+        <input type="date" id="toDate" style="display:none;">
+
+        <button id="searchBtn">🔍</button>
+      </div>
+
+      <div class="bulk-actions">
+        <button id="deleteSelected" class="delete-selected">Delete
+          Selected</button>
+      </div>
+
+      <!-- TABLE -->
+      <div class="table">
+        <div class="table-header">
+          <span><input type="checkbox" id="selectAll"></span>
+          <span>Task</span>
+          <span>Due Date</span>
+          <span>Status</span>
+          <span>Actions</span>
+        </div>
+        <div id="taskList"></div>
+      </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
